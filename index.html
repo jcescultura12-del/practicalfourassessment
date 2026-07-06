@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Carl M. Escultura</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <h2 class="logo">JCE</h2>
+
+  <ul>
+    <li><a onclick="showSection('home')">Home</a></li>
+    <li><a onclick="showSection('about')">About</a></li>
+    <li><a onclick="showSection('skills')">Skills</a></li>
+    <li><a onclick="showSection('projects')">Projects</a></li>
+    <li><a onclick="showSection('contact')">Contact</a></li>
+  </ul>
+
+  <button id="themeToggle">🌙</button>
+</nav>
+
+<section id="home" class="page active">
+  <div class="container hero">
+    <div>
+      <h1>John Carl M. Escultura</h1>
+      <p class="typing"></p>
+      <p class="desc">I design and develop responsive, modern, interactive websites.</p>
+    </div>
+    <img src="iamnot.jpeg" class="profile">
+  </div>
+</section>
+
+<section id="about" class="page">
+  <div class="container about">
+    <div>
+      <h2>About Me</h2>
+      <p>I am a BSIT-WMA student from FEU Institute of Technology passionate about web development.</p>
+      <p>I build modern, functional, and user-friendly web applications and continuously improve my skills.</p>
+      <img src="feuit.jpg" class="about-img">
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="page">
+  <div class="container">
+    <h2>Skills</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>Structure clean and semantic web pages.</p>
+      </div>
+
+      <div class="card">
+        <h3>CSS</h3>
+        <p>Create responsive and stylish layouts.</p>
+      </div>
+
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>Add interactivity and functionality.</p>
+      </div>
+
+      <div class="card">
+        <h3>Roblox Dev</h3>
+        <p>Develop interactive games using scripting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="page">
+  <div class="container">
+    <h2>Projects</h2>
+
+    <div class="grid big">
+      <div class="card">
+        <h3>Roblox Games</h3>
+        <p>Developed immersive games using Roblox Studio.</p>
+      </div>
+
+      <div class="card">
+        <h3>Company Websites</h3>
+        <p>Designed and built websites for businesses.</p>
+      </div>
+
+      <div class="card">
+        <h3>School Projects</h3>
+        <p>Created academic systems and web interfaces.</p>
+      </div>
+    </div>
+
+    <p class="note">📩 Message me for more details</p>
+  </div>
+</section>
+
+<section id="contact" class="page">
+  <div class="container contact">
+    <div>
+      <h2>Contact Me</h2>
+      <p>Feel free to reach out anytime.</p>
+    </div>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
